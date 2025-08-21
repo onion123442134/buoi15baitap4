@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    function tinhGiaithua(n) {
+        if (n < 0) return -1;
+        if (n === 0) return 1;
+        let result = 1;
+        for (let i = 1; i <= n; i++) {
+            result *= i;
+        }
+        return result;
+    }
+
+    let x = Number(prompt("nhap so: "));
+    let num = Number(x);
+
+    if (Number.isInteger(num) && num >= 0) {
+        alert(num + " ! = " + tinhGiaithua(num));
+    } else {
+        alert("Nhap so duong de !!");
+    }
+</script>
+</body>
+</html>

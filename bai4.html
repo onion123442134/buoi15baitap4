@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kiểm tra ký tự số</title>
+</head>
+<body>
+<script>
+    function isDigit(char) {
+        if (char.length !== 1) return false;
+        return !isNaN(char);
+    }
+
+    let input = prompt("Nhập một ký tự:");
+    if (isDigit(input)) {
+        alert(input + " là ký tự số.");
+    } else {
+        alert(input + " KHÔNG phải là ký tự số.");
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    function kiemTraSo(num) {
+        return Number.isInteger(num) && num > 0;
+    }
+
+    let x = Number(prompt("Nhap vao 1 so: "));
+    let kq = kiemTraSo(x);
+    if (kq) {
+        alert(x + " la so nguyen duong");
+    } else {
+        alert(x + " khong phai so nguyen duong");
+    }
+</script>
+</body>
+</html>

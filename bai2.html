@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tính diện tích và chu vi hình tròn</title>
+</head>
+<body>
+<h2>Tính diện tích và chu vi hình tròn</h2>
+
+<Lable>Nhập bán kính: </Lable>
+<input type="number" id="inputR">
+<button onclick="tinhKetqua()">Tính</button>
+<p id="result"></p>
+<p id="result1"></p>
+<script>
+    function dienTich(R) {
+        return Math.PI * R * R;
+    }
+
+    function chuVi(R) {
+        return 2 * R * Math.PI;
+    }
+    function tinhKetqua() {
+        let r =  document.getElementById("inputR").value;
+        let kqdt = dienTich(r);
+        let kqcv = chuVi(r);
+        document.getElementById("result").innerHTML ="dien tich: " + kqdt.toFixed(2);
+        document.getElementById("result1").innerHTML = "chu vi: " + kqcv.toFixed(2);
+    }
+</script>
+</body>
+</html>

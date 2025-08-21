@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    function kiemTraKyTuMang(arr, char) {
+        let count = arr.filter(c => c === char).length;
+        return count > 0 ? count : -1;
+    }
+
+    let arr = ['a', 'b', 'c', 'a', 'd', 'a'];
+
+    let kyTu = prompt("Nhập ký tự cần kiểm tra: ");
+    let kq = kiemTraKyTuMang(arr, kyTu);
+
+    if (kq === -1) {
+        alert("Ký tự '" + kyTu + "' không có trong mảng.");
+    } else {
+        alert("Ký tự '" + kyTu + "' xuất hiện " + kq + " lần trong mảng.");
+    }
+</script>
+</body>
+</html>

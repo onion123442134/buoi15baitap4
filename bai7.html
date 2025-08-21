@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    function Doicho(a, b) {
+        let temp = a;
+        a = b;
+        b = temp;
+        return [a, b];
+    }
+
+    let x = Number(prompt("Nhập số thứ 1: "));
+    let y = Number(prompt("Nhập số thứ 2: "));
+    alert("Trước khi đổi: x = " + x + ", y = " + y);
+    kq = Doicho(x, y);
+    alert("Sau khi đổi: x = " + kq[0] + ", y = " + kq[1]);
+</script>
+</body>
+</html>
